@@ -7,7 +7,7 @@ C++17, qmake. No third-party audio libraries are required.
 ## Build on Windows
 
 Use a 64-bit Qt 6 desktop installation built for MSVC 2019 (e.g. a compatible
-Qt 6.5 kit), including Qt Multimedia.
+Qt 6.6 kit), including Qt Multimedia.
 
 **Qt Creator:** open `plc-lab.pro`, select the MSVC 2019 Qt 6 desktop kit,
 then build and run.
@@ -15,7 +15,7 @@ then build and run.
 **Command line:** in an x64 Native Tools Command Prompt for VS 2019:
 
 ```bat
-set PATH=C:\Qt\6.5.3\msvc2019_64\bin;%PATH%
+set PATH=C:\Qt\6.6.1\msvc2019_64\bin;%PATH%
 mkdir build
 cd build
 qmake ..\plc-lab.pro CONFIG+=release
